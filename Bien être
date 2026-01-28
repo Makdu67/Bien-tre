@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Éclat Naturel - Beauté & Bien-être</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barre de navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-spa"></i> Éclat Naturel
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="active"><i class="fas fa-home"></i> Accueil</a>
+                <a href="boutique.html"><i class="fas fa-store"></i> Boutique</a>
+                <a href="categories.html"><i class="fas fa-list"></i> Catégories</a>
+                <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
+                <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+                <a href="panier.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Votre Beauté, Notre Passion</h1>
+            <p>Découvrez des produits naturels pour sublimer votre peau</p>
+            <a href="boutique.html" class="btn-hero">Explorer la collection</a>
+        </div>
+    </section>
+
+    <!-- Catégories -->
+    <section class="categories">
+        <h2>Nos Univers</h2>
+        <div class="category-grid">
+            <div class="category-card" onclick="location.href='boutique.html?cat=maquillage'">
+                <div class="category-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <h3>Maquillage</h3>
+                <p>Teint parfait, lèvres sublimes</p>
+            </div>
+            <div class="category-card" onclick="location.href='boutique.html?cat=visage'">
+                <div class="category-icon">
+                    <i class="fas fa-smile"></i>
+                </div>
+                <h3>Soins Visage</h3>
+                <p>Hydratation & Anti-âge</p>
+            </div>
+            <div class="category-card" onclick="location.href='boutique.html?cat=corps'">
+                <div class="category-icon">
+                    <i class="fas fa-hand-sparkles"></i>
+                </div>
+                <h3>Soins Corps</h3>
+                <p>Douceur et nutrition</p>
+            </div>
+            <div class="category-card" onclick="location.href='boutique.html?cat=bienetre'">
+                <div class="category-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>Bien-être</h3>
+                <p>Détente & Sérénité</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produits phares -->
+    <section class="featured-products">
+        <h2>Nos Best-Sellers</h2>
+        <div class="products-grid" id="featured-products">
+            <!-- Les produits sont chargés via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Conseils Beauté Exclusifs</h2>
+            <p>Inscrivez-vous pour recevoir nos conseils et promotions</p>
+            <form id="newsletter-form">
+                <input type="email" placeholder="Votre email" required>
+                <button type="submit">S'inscrire</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Éclat Naturel</h3>
+                <p>Votre destination beauté naturelle et bien-être depuis 2024.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens rapides</h3>
+                <a href="boutique.html">Boutique</a>
+                <a href="blog.html">Blog Beauté</a>
+                <a href="contact.html">Contact</a>
+                <a href="mentions.html">Mentions légales</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><i class="fas fa-envelope"></i> contact@eclatnaturel.fr</p>
+                <p><i class="fas fa-phone"></i> 01 23 45 67 89</p>
+            </div>
+            <div class="footer-section">
+                <h3>Paiement sécurisé</h3>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-stripe"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Éclat Naturel. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique - Éclat Naturel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <!-- Même navigation que index.html -->
+    </nav>
+
+    <section class="shop-header">
+        <h1>Notre Boutique</h1>
+        <p>Tous nos produits beauté et bien-être</p>
+    </section>
+
+    <div class="shop-container">
+        <!-- Filtres -->
+        <aside class="filters">
+            <h3><i class="fas fa-filter"></i> Filtres</h3>
+            
+            <div class="filter-group">
+                <h4>Catégories</h4>
+                <label><input type="checkbox" value="maquillage"> Maquillage</label>
+                <label><input type="checkbox" value="visage"> Soins Visage</label>
+                <label><input type="checkbox" value="corps"> Soins Corps</label>
+                <label><input type="checkbox" value="bienetre"> Bien-être</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Prix</h4>
+                <input type="range" min="5" max="150" value="150" id="price-slider">
+                <p>Jusqu'à : <span id="price-value">150€</span></p>
+            </div>
+
+            <div class="filter-group">
+                <h4>Type de peau</h4>
+                <label><input type="checkbox" value="seche"> Peau sèche</label>
+                <label><input type="checkbox" value="grasse"> Peau grasse</label>
+                <label><input type="checkbox" value="mixte"> Peau mixte</label>
+                <label><input type="checkbox" value="sensible"> Peau sensible</label>
+            </div>
+
+            <button class="btn-filter" onclick="applyFilters()">Appliquer</button>
+            <button class="btn-filter reset" onclick="resetFilters()">Réinitialiser</button>
+        </aside>
+
+        <!-- Produits -->
+        <main class="products-container">
+            <div class="products-header">
+                <h2 id="products-count">12 Produits</h2>
+                <select id="sort-products">
+                    <option value="default">Trier par</option>
+                    <option value="price-asc">Prix croissant</option>
+                    <option value="price-desc">Prix décroissant</option>
+                    <option value="name">Nom A-Z</option>
+                </select>
+            </div>
+
+            <div class="products-grid" id="all-products">
+                <!-- Produits chargés via JavaScript -->
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="page-btn">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <span>...</span>
+                <button class="page-btn">Suivant</button>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <!-- Même footer que index.html -->
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+    <script src="products.js"></script>
+</body>
+</html>
+
+/* Variables et Reset */
+:root {
+    --rose-poudre: #F8C8DC;
+    --blanc-casse: #FAF3F0;
+    --or: #D4AF37;
+    --vert-sage: #9CAF88;
+    --texte: #333333;
+    --texte-clair: #666666;
+    --fond-footer: #2C3E50;
+    --ombre: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--texte);
+    background-color: var(--blanc-casse);
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+    background: white;
+    box-shadow: var(--ombre);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 1rem 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--or);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.logo i {
+    margin-right: 10px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--texte);
+    font-weight: 500;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--or);
+}
+
+.cart-icon {
+    position: relative;
+    padding: 8px 15px;
+    background: var(--rose-poudre);
+    border-radius: 20px;
+}
+
+#cart-count {
+    position: absolute;
+    top: -8px;
+    right: -5px;
+    background: var(--or);
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.8rem;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--texte);
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1600');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 1rem;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+}
+
+.btn-hero {
+    background: var(--or);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn-hero:hover {
+    transform: translateY(-3px);
+    background: #c19b2e;
+}
+
+/* Catégories */
+.categories {
+    padding: 5rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.categories h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--texte);
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.category-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: var(--ombre);
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+}
+
+.category-icon {
+    width: 70px;
+    height: 70px;
+    background: var(--rose-poudre);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 1.8rem;
+    color: white;
+}
+
+.category-card h3 {
+    margin-bottom: 0.5rem;
+    color: var(--texte);
+}
+
+.category-card p {
+    color: var(--texte-clair);
+}
+
+/* Produits */
+.featured-products {
+    padding: 5rem 2rem;
+    background: white;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.featured-products h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background: var(--blanc-casse);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--ombre);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-img {
+    height: 250px;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--texte-clair);
+    font-size: 3rem;
+}
+
+.product-info {
+    padding: 1.5rem;
+}
+
+.product-category {
+    color: var(--vert-sage);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.product-name {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--texte);
+}
+
+.product-description {
+    color: var(--texte-clair);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    height: 60px;
+    overflow: hidden;
+}
+
+.product-price {
+    font-size: 1.5rem;
+    color: var(--or);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.product-rating {
+    color: #FFD700;
+    margin-bottom: 1rem;
+}
+
+.btn-add-cart {
+    width: 100%;
+    padding: 0.8rem;
+    background: var(--rose-poudre);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-add-cart:hover {
+    background: #e8b4c9;
+}
+
+/* Newsletter */
+.newsletter {
+    background: linear-gradient(135deg, var(--rose-poudre), var(--vert-sage));
+    padding: 4rem 2rem;
+    text-align: center;
+    color: white;
+}
+
+.newsletter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.newsletter p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+#newsletter-form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+}
+
+#newsletter-form input {
+    flex: 1;
+    padding: 1rem;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+}
+
+#newsletter-form button {
+    padding: 1rem 2rem;
+    background: var(--or);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+#newsletter-form button:hover {
+    background: #c19b2e;
+}
+
+/* Footer */
+footer {
+    background: var(--fond-footer);
+    color: white;
+    padding: 3rem 2rem 1rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.footer-section a {
+    display: block;
+    color: #ddd;
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: var(--or);
+}
+
+.footer-section p {
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.payment-icons {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.8rem;
+    margin-top: 1rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Page Boutique */
+.shop-header {
+    background: linear-gradient(135deg, var(--vert-sage), var(--rose-poudre));
+    padding: 3rem 2rem;
+    text-align: center;
+    color: white;
+}
+
+.shop-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+}
+
+.shop-container {
+    max-width: 1200px;
+    margin: 3rem auto;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 3rem;
+    padding: 0 2rem;
+}
+
+.filters {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: var(--ombre);
+    height: fit-content;
+}
+
+.filter-group {
+    margin-bottom: 2rem;
+}
+
+.filter-group h4 {
+    margin-bottom: 1rem;
+    color: var(--texte);
+    font-size: 1.1rem;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+}
+
+.filter-group input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+#price-slider {
+    width: 100%;
+    margin: 1rem 0;
+}
+
+.btn-filter {
+    width: 100%;
+    padding: 0.8rem;
+    background: var(--vert-sage);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.btn-filter.reset {
+    background: var(--texte-clair);
+}
+
+.products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+#sort-products {
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 3rem;
+}
+
+.page-btn {
+    padding: 0.5rem 1rem;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.page-btn:hover {
+    background: var(--rose-poudre);
+    color: white;
+    border-color: var(--rose-poudre);
+}
+
+/* Panier */
+.cart-container {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+.cart-items {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: var(--ombre);
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 100px 1fr auto auto auto;
+    gap: 2rem;
+    align-items: center;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item-img {
+    width: 100px;
+    height: 100px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: var(--texte-clair);
+}
+
+.cart-item-info h4 {
+    margin-bottom: 0.5rem;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-btn {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-summary {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: var(--ombre);
+    margin-top: 2rem;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.total {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--or);
+}
+
+.btn-checkout {
+    width: 100%;
+    padding: 1rem;
+    background: var(--or);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background 0.3s;
+}
+
+.btn-checkout:hover {
+    background: #c19b2e;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    
+    .menu-toggle {
+        display: block;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .shop-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .cart-item {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    #newsletter-form {
+        flex-direction: column;
+    }
+    
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+// Données des produits (à remplacer par une vraie base de données)
+const produits = [
+    {
+        id: 1,
+        nom: "Sérum Vitamine C",
+        categorie: "visage",
+        prix: 42.90,
+        description: "Sérum anti-âge à la vitamine C pure pour un teint éclatant",
+        image: "💎",
+        note: 4.5,
+        typePeau: ["tous", "seche", "mixte"],
+        enStock: true
+    },
+    {
+        id: 2,
+        nom: "Palette Nude Élégance",
+        categorie: "maquillage",
+        prix: 35.50,
+        description: "10 nuances nude pour un maquillage naturel et sophistiqué",
+        image: "🎨",
+        note: 4.8,
+        typePeau: ["tous"],
+        enStock: true
+    },
+    {
+        id: 3,
+        nom: "Crème Corps Hydratante",
+        categorie: "corps",
+        prix: 28.75,
+        description: "Hydratation intense 24h avec beurre de karité bio",
+        image: "🧴",
+        note: 4.3,
+        typePeau: ["seche", "sensible"],
+        enStock: true
+    },
+    {
+        id: 4,
+        nom: "Huile de Massage Relaxante",
+        categorie: "bienetre",
+        prix: 39.90,
+        description: "Huile aux huiles essentielles de lavande pour la détente",
+        image: "💆‍♀️",
+        note: 4.7,
+        typePeau: ["tous"],
+        enStock: true
+    },
+    {
+        id: 5,
+        nom: "Démaquillant Doux",
+        categorie: "visage",
+        prix: 22.50,
+        description: "Démaquillant bi-phase pour les yeux sensibles",
+        image: "💧",
+        note: 4.4,
+        typePeau: ["sensible", "tous"],
+        enStock: true
+    },
+    {
+        id: 6,
+        nom: "Baume à Lèvres Réparateur",
+        categorie: "maquillage",
+        prix: 16.90,
+        description: "Soin réparateur aux cires végétales, SPF 15",
+        image: "👄",
+        note: 4.6,
+        typePeau: ["tous"],
+        enStock: true
+    },
+    {
+        id: 7,
+        nom: "Gommage Corps Café",
+        categorie: "corps",
+        prix: 32.00,
+        description: "Gommage énergisant à base de marc de café bio",
+        image: "☕",
+        note: 4.2,
+        typePeau: ["tous"],
+        enStock: true
+    },
+    {
+        id: 8,
+        nom: "Bougie Parfumée Zen",
+        categorie: "bienetre",
+        prix: 45.00,
+        description: "Bougie soja aux notes de santal et vanille",
+        image: "🕯️",
+        note: 4.9,
+        typePeau: ["tous"],
+        enStock: true
+    }
+];
+
+// Initialiser le panier
+let panier = JSON.parse(localStorage.getItem('panier')) || [];
+let countPanier = panier.reduce((total, item) => total + item.quantite, 0);
+document.getElementById('cart-count').textContent = countPanier;
+
+// Afficher les produits phares
+function afficherProduitsPhares() {
+    const container = document.getElementById('featured-products');
+    if (!container) return;
+    
+    const produitsPhares = produits.slice(0, 4);
+    
+    container.innerHTML = produitsPhares.map(produit => `
+        <div class="product-card">
+            <div class="product-img">${produit.image}</div>
+            <div class="product-info">
+                <div class="product-category">${produit.categorie}</div>
+                <h3 class="product-name">${produit.nom}</h3>
+                <p class="product-description">${produit.description}</p>
+                <div class="product-rating">
+                    ${'★'.repeat(Math.floor(produit.note))}${'☆'.repeat(5-Math.floor(produit.note))}
+                    <span>(${produit.note})</span>
+                </div>
+                <div class="product-price">${produit.prix.toFixed(2)}€</div>
+                <button class="btn-add-cart" onclick="ajouterAuPanier(${produit.id})">
+                    <i class="fas fa-cart-plus"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+    `).join('');
+}
+
+// Afficher tous les produits
+function afficherTousProduits() {
+    const container = document.getElementById('all-products');
+    if (!container) return;
+    
+    container.innerHTML = produits.map(produit => `
+        <div class="product-card" data-categorie="${produit.categorie}" 
+             data-typepeau="${produit.typePeau.join(' ')}" 
+             data-prix="${produit.prix}">
+            <div class="product-img">${produit.image}</div>
+            <div class="product-info">
+                <div class="product-category">${produit.categorie}</div>
+                <h3 class="product-name">${produit.nom}</h3>
+                <p class="product-description">${produit.description}</p>
+                <div class="product-rating">
+                    ${'★'.repeat(Math.floor(produit.note))}${'☆'.repeat(5-Math.floor(produit.note))}
+                    <span>(${produit.note})</span>
+                </div>
+                <div class="product-price">${produit.prix.toFixed(2)}€</div>
+                <button class="btn-add-cart" onclick="ajouterAuPanier(${produit.id})">
+                    <i class="fas fa-cart-plus"></i> Ajouter au panier
+                </button>
+            </div>
+        </div>
+    `).join('');
+    
+    document.getElementById('products-count').textContent = `${produits.length} Produits`;
+}
+
+// Gestion du panier
+function ajouterAuPanier(idProduit) {
+    const produit = produits.find(p => p.id === idProduit);
+    const existingItem = panier.find(item => item.id === idProduit);
+    
+    if (existingItem) {
+        existingItem.quantite++;
+    } else {
+        panier.push({
+            ...produit,
+            quantite: 1
+        });
+    }
+    
+    // Mettre à jour le localStorage
+    localStorage.setItem('panier', JSON.stringify(panier));
+    
+    // Mettre à jour le compteur
+    countPanier = panier.reduce((total, item) => total + item.quantite, 0);
+    document.getElementById('cart-count').textContent = countPanier;
+    
+    // Notification
+    showNotification(`${produit.nom} ajouté au panier !`);
+}
+
+function showNotification(message) {
+    const notification = document.createElement('div');
+    notification.className = 'notification';
+    notification.textContent = message;
+    notification.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: var(--vert-sage);
+        color: white;
+        padding: 1rem 2rem;
+        border-radius: 8px;
+        z-index: 10000;
+        animation: slideIn 0.3s ease;
+    `;
+    
+    document.body.appendChild(notification);
+    
+    setTimeout(() => {
+        notification.remove();
+    }, 3000);
+}
+
+// Newsletter
+document.getElementById('newsletter-form')?.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const email = this.querySelector('input[type="email"]').value;
+    
+    // Ici, vous enverriez l'email à votre serveur
+    showNotification(`Merci ! Vous êtes inscrit avec : ${email}`);
+    this.reset();
+});
+
+// Filtres
+function applyFilters() {
+    const checkboxes = document.querySelectorAll('input[type="checkbox"]:checked');
+    const categories = Array.from(checkboxes).map(cb => cb.value);
+    const priceMax = document.getElementById('price-slider').value;
+    
+    document.querySelectorAll('.product-card').forEach(card => {
+        const cardPrice = parseFloat(card.dataset.prix);
+        const cardCategory = card.dataset.categorie;
+        const cardSkinTypes = card.dataset.typepeau.split(' ');
+        
+        let show = true;
+        
+        // Filtre par catégorie
+        if (categories.length > 0 && !categories.includes(cardCategory)) {
+            show = false;
+        }
+        
+        // Filtre par prix
+        if (cardPrice > priceMax) {
+            show = false;
+        }
+        
+        card.style.display = show ? 'block' : 'none';
+    });
+    
+    // Mettre à jour le compteur
+    const visibleProducts = document.querySelectorAll('.product-card[style="display: block"]').length;
+    document.getElementById('products-count').textContent = `${visibleProducts} Produits`;
+}
+
+function resetFilters() {
+    document.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = false);
+    document.getElementById('price-slider').value = 150;
+    document.getElementById('price-value').textContent = '150€';
+    applyFilters();
+}
+
+// Slider prix
+document.getElementById('price-slider')?.addEventListener('input', function() {
+    document.getElementById('price-value').textContent = `${this.value}€`;
+});
+
+// Tri des produits
+document.getElementById('sort-products')?.addEventListener('change', function() {
+    const value = this.value;
+    
+    if (value === 'price-asc') {
+        produits.sort((a, b) => a.prix - b.prix);
+    } else if (value === 'price-desc') {
+        produits.sort((a, b) => b.prix - a.prix);
+    } else if (value === 'name') {
+        produits.sort((a, b) => a.nom.localeCompare(b
+
